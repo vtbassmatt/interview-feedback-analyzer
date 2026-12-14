@@ -6,7 +6,7 @@ This repository includes a devcontainer configuration optimized for Next.js web 
 
 ### Base Environment
 
-- **Node.js 20** with TypeScript support
+- **Node.js 20** with TypeScript support on Debian Bookworm
 - **pnpm** for fast package management
 - **Git** with GitHub CLI
 
@@ -118,6 +118,12 @@ pnpm dev
 
 - Ensure Docker is running on your machine
 - Try rebuilding the container: `Dev Containers: Rebuild Container`
+
+### Package downloads fail with HTTP 404
+
+- The container uses Debian Bookworm; the previous Bullseye image failed while downloading security packages.
+- In a Codespaces recovery container, run `Codespaces: Rebuild Container` from the Command Palette after updating the configuration.
+- Locally, run `Dev Containers: Rebuild Container Without Cache`.
 
 ### Extensions not loading
 

@@ -1,5 +1,5 @@
 # Use the official Microsoft devcontainer image as base
-FROM mcr.microsoft.com/devcontainers/typescript-node:1-20-bullseye
+FROM mcr.microsoft.com/devcontainers/typescript-node:20-bookworm
 
 # Install additional system packages
 RUN apt-get update && apt-get install -y \
